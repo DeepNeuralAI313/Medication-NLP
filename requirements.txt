@@ -1,0 +1,36 @@
+# Core ML Libraries
+torch
+transformers[torch]
+datasets
+accelerate
+
+# Streamlit Application
+streamlit
+
+# # API Framework
+# fastapi
+# uvicorn
+# pydantic
+
+# Data Processing
+pandas
+numpy
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Jupyter Notebook
+jupyter
+ipywidgets
+
+# Evaluation Metrics
+seqeval
+
+# Progress Bar
+tqdm
+
+# Tokenization
+sentencepiece

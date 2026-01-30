@@ -1,0 +1,2838 @@
+{
+    "description": "Training data for medication status classification (Accepted, Declined, Pending)",
+    "labels": {
+        "0": "accepted",
+        "1": "declined",
+        "2": "pending"
+    },
+    "data": [
+        {
+            "text": "Referral for Influenza Vaccine is pending.",
+            "label": 2
+        },
+        {
+            "text": "He is willing to try Sertraline.",
+            "label": 0
+        },
+        {
+            "text": "Lisinopril prescription sent, awaiting pharmacy confirmation.",
+            "label": 2
+        },
+        {
+            "text": "Patient declined the Metformin prescription due to gastrointestinal concerns.",
+            "label": 1
+        },
+        {
+            "text": "Atorvastatin accepted and will start tonight.",
+            "label": 0
+        },
+        {
+            "text": "Prior authorization required for Humira - submission in progress.",
+            "label": 2
+        },
+        {
+            "text": "Patient agreed to begin Amlodipine 5mg daily.",
+            "label": 0
+        },
+        {
+            "text": "Declined flu shot citing previous reaction.",
+            "label": 1
+        },
+        {
+            "text": "Insurance approval pending for Xarelto.",
+            "label": 2
+        },
+        {
+            "text": "Willing to accept Albuterol inhaler prescription.",
+            "label": 0
+        },
+        {
+            "text": "Refused statin therapy despite elevated cholesterol.",
+            "label": 1
+        },
+        {
+            "text": "Prescription sent electronically, waiting for pharmacy processing.",
+            "label": 2
+        },
+        {
+            "text": "Patient consented to starting Insulin therapy.",
+            "label": 0
+        },
+        {
+            "text": "Declined antidepressant medication at this time.",
+            "label": 1
+        },
+        {
+            "text": "Medication reconciliation in progress with pharmacy.",
+            "label": 2
+        },
+        {
+            "text": "Accepted recommendation for Omeprazole therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused opioid medication for pain management.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting specialist consultation before finalizing medication plan.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to trial of Gabapentin for neuropathy.",
+            "label": 0
+        },
+        {
+            "text": "Declined prophylactic antibiotics prior to dental procedure.",
+            "label": 1
+        },
+        {
+            "text": "Prior authorization submitted, awaiting insurance response.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Metoprolol prescription without hesitation.",
+            "label": 0
+        },
+        {
+            "text": "Refused anticoagulation therapy due to bleeding concerns.",
+            "label": 1
+        },
+        {
+            "text": "Medication delivery scheduled for next week.",
+            "label": 2
+        },
+        {
+            "text": "Willing to try Losartan for blood pressure control.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined antipsychotic medication recommendation.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy checking formulary coverage before dispensing.",
+            "label": 2
+        },
+        {
+            "text": "Accepted prescription for Hydrochlorothiazide.",
+            "label": 0
+        },
+        {
+            "text": "Refused chemotherapy after discussing side effects.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for laboratory results before medication initiation.",
+            "label": 2
+        },
+        {
+            "text": "Patient agreed to begin Levothyroxine therapy.",
+            "label": 0
+        },
+        {
+            "text": "Declined vaccination for personal reasons.",
+            "label": 1
+        },
+        {
+            "text": "Medication order placed, awaiting nursing administration.",
+            "label": 2
+        },
+        {
+            "text": "Accepted recommendation for Warfarin therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused prophylactic Tamiflu prescription.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requires step therapy before approving medication.",
+            "label": 2
+        },
+        {
+            "text": "Willing to start Furosemide as prescribed.",
+            "label": 0
+        },
+        {
+            "text": "Declined statin due to muscle pain concerns.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting prior authorization for biologic medication.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Spironolactone prescription.",
+            "label": 0
+        },
+        {
+            "text": "Refused insulin pump therapy despite elevated A1C.",
+            "label": 1
+        },
+        {
+            "text": "Medication samples being obtained from pharmacy.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to trial of Duloxetine for depression.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined hormone replacement therapy.",
+            "label": 1
+        },
+        {
+            "text": "Prescription sent to mail-order pharmacy for processing.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Carvedilol for heart failure management.",
+            "label": 0
+        },
+        {
+            "text": "Refused antipsychotic depot injection.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for medication counseling appointment.",
+            "label": 2
+        },
+        {
+            "text": "Willing to begin Allopurinol for gout prevention.",
+            "label": 0
+        },
+        {
+            "text": "Declined prophylaxis for opportunistic infections.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy verifying patient's allergy information.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Finasteride prescription.",
+            "label": 0
+        },
+        {
+            "text": "Refused blood pressure medication due to cost concerns.",
+            "label": 1
+        },
+        {
+            "text": "Insurance company reviewing medical necessity documentation.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to start Tamsulosin for BPH symptoms.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined smoking cessation medication.",
+            "label": 1
+        },
+        {
+            "text": "Medication delivery delayed due to weather conditions.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Montelukast for asthma control.",
+            "label": 0
+        },
+        {
+            "text": "Refused prophylactic antibiotic for joint replacement.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting renal function tests before dose adjustment.",
+            "label": 2
+        },
+        {
+            "text": "Patient willing to try Clopidogrel.",
+            "label": 0
+        },
+        {
+            "text": "Declined influenza vaccination due to egg allergy concern.",
+            "label": 1
+        },
+        {
+            "text": "Prescription transmitted, awaiting pharmacy verification.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Glipizide for diabetes management.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused appetite stimulant medication.",
+            "label": 1
+        },
+        {
+            "text": "Medication coverage determination in process.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to begin Venlafaxine for anxiety.",
+            "label": 0
+        },
+        {
+            "text": "Declined bisphosphonate therapy for osteoporosis.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requires quantity limit exception.",
+            "label": 2
+        },
+        {
+            "text": "Willing to accept Docusate for constipation.",
+            "label": 0
+        },
+        {
+            "text": "Refused antiviral medication for herpes outbreak.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting specialty pharmacy authorization.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Trazodone for insomnia.",
+            "label": 0
+        },
+        {
+            "text": "Declined migraine prophylaxis medication.",
+            "label": 1
+        },
+        {
+            "text": "Medication prior authorization appeal submitted.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to start Methotrexate for rheumatoid arthritis.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused ADHD medication for child.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for hepatic function panel results.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Esomeprazole for GERD treatment.",
+            "label": 0
+        },
+        {
+            "text": "Declined testosterone replacement therapy.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy checking for drug interactions.",
+            "label": 2
+        },
+        {
+            "text": "Willing to begin Rivaroxaban for DVT prophylaxis.",
+            "label": 0
+        },
+        {
+            "text": "Refused prophylactic penicillin for sickle cell.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requesting additional clinical information.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Quetiapine prescription.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication-assisted treatment for addiction.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting insurance formulary exception approval.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to trial of Pregabalin for neuropathic pain.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused eye drops for glaucoma.",
+            "label": 1
+        },
+        {
+            "text": "Medication delivery scheduled for tomorrow morning.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Alendronate for bone density improvement.",
+            "label": 0
+        },
+        {
+            "text": "Declined topical steroid for eczema.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy verifying dose with prescribing physician.",
+            "label": 2
+        },
+        {
+            "text": "Willing to start Memantine for dementia.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for overactive bladder.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for genetic test results before treatment.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Oxybutynin prescription.",
+            "label": 0
+        },
+        {
+            "text": "Declined antiviral prophylaxis after transplant.",
+            "label": 1
+        },
+        {
+            "text": "Prior authorization requires peer-to-peer review.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to begin Donepezil for Alzheimer's.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused appetite suppressant medication.",
+            "label": 1
+        },
+        {
+            "text": "Insurance coverage verification in progress.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Sodium Bicarbonate for acidosis.",
+            "label": 0
+        },
+        {
+            "text": "Declined mood stabilizer for bipolar disorder.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting echocardiogram results before initiation.",
+            "label": 2
+        },
+        {
+            "text": "Willing to try Cyclobenzaprine for muscle spasms.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for restless leg syndrome.",
+            "label": 1
+        },
+        {
+            "text": "Medication out of stock at local pharmacy.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Baclofen for spasticity.",
+            "label": 0
+        },
+        {
+            "text": "Declined prophylactic antibiotic for mitral valve.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for insurance pre-certification.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to start Topiramate for migraine prevention.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused medication for psoriasis.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy conducting medication therapy review.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Chlorthalidone for hypertension.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for erectile dysfunction.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting insurance tier exception approval.",
+            "label": 2
+        },
+        {
+            "text": "Willing to begin Glimepiride for diabetes.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for hot flashes.",
+            "label": 1
+        },
+        {
+            "text": "Medication requires temperature-controlled shipping.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Doxazosin prescription.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for social anxiety.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requires trial of alternative medication.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to trial of Bupropion for depression.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused antipsychotic for schizophrenia.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for liver biopsy results before treatment.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Mirtazapine for depression and appetite.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for alcohol dependence.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy verifying medication with insurance.",
+            "label": 2
+        },
+        {
+            "text": "Willing to start Colchicine for gout flare.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for hair loss.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requesting medical records review.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Nifedipine prescription.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for diabetic retinopathy.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting insurance determination for specialty drug.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to begin Propranolol for performance anxiety.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused medication for OCD.",
+            "label": 1
+        },
+        {
+            "text": "Medication requires compounding at specialty pharmacy.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Hydralazine for blood pressure control.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for urinary retention.",
+            "label": 1
+        },
+        {
+            "text": "Insurance company conducting utilization review.",
+            "label": 2
+        },
+        {
+            "text": "Willing to try Citalopram for depression.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for chronic pancreatitis pain.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting insurance gap exception approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Aripiprazole prescription.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for neuropathic pain.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy checking for therapeutic alternatives.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to start Valproic Acid for seizures.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused medication for fibromyalgia.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for insurance formulary update.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Insulin Glargine for diabetes.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for COPD exacerbation.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requires dose optimization first.",
+            "label": 2
+        },
+        {
+            "text": "Willing to begin Linagliptin for type 2 diabetes.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for postherpetic neuralgia.",
+            "label": 1
+        },
+        {
+            "text": "Medication requires REMS program enrollment.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Rosuvastatin prescription.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for benign tremors.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting insurance coverage for combination therapy.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to trial of Escitalopram for anxiety.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused medication for pruritus.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy conducting medication affordability check.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Fenofibrate for hypertriglyceridemia.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for chronic hives.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requesting treatment failure documentation.",
+            "label": 2
+        },
+        {
+            "text": "Willing to start Nitrofurantoin for UTI.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for Raynaud's phenomenon.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting insurance approval for infusion therapy.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Isosorbide mononitrate.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for chronic cough.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy verifying patient assistance program eligibility.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to begin Methadone for pain management.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused medication for gastroparesis.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for insurance network exception.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Potassium Chloride for hypokalemia.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for benign fasciculations.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requires mail-order pharmacy for maintenance med.",
+            "label": 2
+        },
+        {
+            "text": "Willing to try Zolpidem for insomnia.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for excessive daytime sleepiness.",
+            "label": 1
+        },
+        {
+            "text": "Medication requires coordination of benefits.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Ezetimibe prescription.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for premenstrual dysphoria.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting insurance decision on non-formulary request.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to start Pioglitazone for diabetes.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused medication for tardive dyskinesia.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy checking for generic substitution.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Ramipril for cardiovascular protection.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for orthostatic hypotension.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requires quantity limit override.",
+            "label": 2
+        },
+        {
+            "text": "Willing to begin Sitagliptin for diabetes control.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for nocturnal enuresis.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting insurance response on formulary exception.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Valsartan prescription.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for chronic prostatitis.",
+            "label": 1
+        },
+        {
+            "text": "Pharmacy conducting drug utilization review.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to trial of Lamotrigine for bipolar.",
+            "label": 0
+        },
+        {
+            "text": "Patient refused medication for burning mouth syndrome.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for insurance benefit verification.",
+            "label": 2
+        },
+        {
+            "text": "Accepted Spironolactone for hormonal acne.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for restless anal syndrome.",
+            "label": 1
+        },
+        {
+            "text": "Insurance requires clinical trial participation first.",
+            "label": 2
+        },
+        {
+            "text": "Willing to start Febuxostat for gout.",
+            "label": 0
+        },
+        {
+            "text": "Refused medication for chronic pelvic pain.",
+            "label": 1
+        },
+        {
+            "text": "Medication requires special handling instructions.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Bumetanide prescription.",
+            "label": 0
+        },
+        {
+            "text": "Declined medication for essential tremor.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting insurance prior authorization decision.",
+            "label": 2
+        },
+        {
+            "text": "Referral for Influenza Vaccine is pending.",
+            "label": 2
+        },
+        {
+            "text": "He is willing to try Sertraline.",
+            "label": 0
+        },
+        {
+            "text": "Lisinopril prescription sent, awaiting pharmacy confirmation.",
+            "label": 2
+        },
+        {
+            "text": "Status of Simvastatin is currently pending.",
+            "label": 2
+        },
+        {
+            "text": "Patient states they will not take Pantoprazole.",
+            "label": 1
+        },
+        {
+            "text": "She declined the Metoprolol offer.",
+            "label": 1
+        },
+        {
+            "text": "The patient refused the Pantoprazole.",
+            "label": 1
+        },
+        {
+            "text": "Referral for Influenza Vaccine is pending.",
+            "label": 2
+        },
+        {
+            "text": "Patient declined Pantoprazole due to side effects.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the prescription for COVID-19 Booster.",
+            "label": 1
+        },
+        {
+            "text": "Albuterol order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Sertraline, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient rejected the prescription for Simvastatin.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the prescription for Simvastatin.",
+            "label": 1
+        },
+        {
+            "text": "Influenza Vaccine order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "We are waiting on insurance for Insulin.",
+            "label": 2
+        },
+        {
+            "text": "The patient accepted the Gabapentin.",
+            "label": 0
+        },
+        {
+            "text": "The patient accepted the Hydrochlorothiazide.",
+            "label": 0
+        },
+        {
+            "text": "The patient is compliant with Atorvastatin.",
+            "label": 0
+        },
+        {
+            "text": "The patient is compliant with Omeprazole.",
+            "label": 0
+        },
+        {
+            "text": "Hydrochlorothiazide prescription sent, awaiting pharmacy confirmation.",
+            "label": 2
+        },
+        {
+            "text": "Amoxicillin order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "She accepted the recommendation for Pantoprazole.",
+            "label": 0
+        },
+        {
+            "text": "Pending approval for Albuterol.",
+            "label": 2
+        },
+        {
+            "text": "Gabapentin order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "He is willing to try Simvastatin.",
+            "label": 0
+        },
+        {
+            "text": "Declined Metformin citing personal reasons.",
+            "label": 1
+        },
+        {
+            "text": "The patient refused the Albuterol.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting labwork before initiating Lisinopril.",
+            "label": 2
+        },
+        {
+            "text": "Patient verbally agreed to COVID-19 Booster therapy.",
+            "label": 0
+        },
+        {
+            "text": "He decided against Ibuprofen.",
+            "label": 1
+        },
+        {
+            "text": "Referral for Omeprazole is pending.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed COVID-19 Booster, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Decision on Ibuprofen deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Started Atorvastatin 50mg daily.",
+            "label": 0
+        },
+        {
+            "text": "Waiting for results before starting Amlodipine.",
+            "label": 2
+        },
+        {
+            "text": "Lisinopril prescription sent, awaiting pharmacy confirmation.",
+            "label": 2
+        },
+        {
+            "text": "He is willing to try Metformin.",
+            "label": 0
+        },
+        {
+            "text": "We are waiting on insurance for Pantoprazole.",
+            "label": 2
+        },
+        {
+            "text": "Patient rejected the prescription for Omeprazole.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the prescription for Albuterol.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the prescription for Lisinopril.",
+            "label": 1
+        },
+        {
+            "text": "Status of Amoxicillin is currently pending.",
+            "label": 2
+        },
+        {
+            "text": "Decision on Pantoprazole deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Decision on Pantoprazole deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Waiting for results before starting Pantoprazole.",
+            "label": 2
+        },
+        {
+            "text": "Patient agreed to start COVID-19 Booster.",
+            "label": 0
+        },
+        {
+            "text": "Started Simvastatin 50mg daily.",
+            "label": 0
+        },
+        {
+            "text": "Simvastatin order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Sertraline order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "The patient refused the Albuterol.",
+            "label": 1
+        },
+        {
+            "text": "We are waiting on insurance for Omeprazole.",
+            "label": 2
+        },
+        {
+            "text": "Referral for Gabapentin is pending.",
+            "label": 2
+        },
+        {
+            "text": "Patient is hesitant and declined Ibuprofen.",
+            "label": 1
+        },
+        {
+            "text": "Pending approval for Insulin.",
+            "label": 2
+        },
+        {
+            "text": "Patient does not want to take COVID-19 Booster.",
+            "label": 1
+        },
+        {
+            "text": "Discussion about Sertraline tabled for now.",
+            "label": 2
+        },
+        {
+            "text": "She accepted the recommendation for Pantoprazole.",
+            "label": 0
+        },
+        {
+            "text": "Patient states they will not take Losartan.",
+            "label": 1
+        },
+        {
+            "text": "Patient verbally agreed to Sertraline therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient agreed to start Metformin.",
+            "label": 0
+        },
+        {
+            "text": "Decision on Amoxicillin deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Patient verbally agreed to Amlodipine therapy.",
+            "label": 0
+        },
+        {
+            "text": "He decided against Losartan.",
+            "label": 1
+        },
+        {
+            "text": "The patient refused the Amlodipine.",
+            "label": 1
+        },
+        {
+            "text": "The patient accepted the Metoprolol.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting labwork before initiating Omeprazole.",
+            "label": 2
+        },
+        {
+            "text": "Started Amlodipine 50mg daily.",
+            "label": 0
+        },
+        {
+            "text": "The patient refused the Atorvastatin.",
+            "label": 1
+        },
+        {
+            "text": "He decided against COVID-19 Booster.",
+            "label": 1
+        },
+        {
+            "text": "Pending approval for Amoxicillin.",
+            "label": 2
+        },
+        {
+            "text": "Patient is hesitant and declined Hydrochlorothiazide.",
+            "label": 1
+        },
+        {
+            "text": "Status of Levothyroxine is currently pending.",
+            "label": 2
+        },
+        {
+            "text": "Patient consented to receive Metoprolol.",
+            "label": 0
+        },
+        {
+            "text": "The patient is compliant with Omeprazole.",
+            "label": 0
+        },
+        {
+            "text": "The patient accepted the Metformin.",
+            "label": 0
+        },
+        {
+            "text": "Status of Omeprazole is currently pending.",
+            "label": 2
+        },
+        {
+            "text": "Patient agreed to start Metoprolol.",
+            "label": 0
+        },
+        {
+            "text": "The patient is compliant with Ibuprofen.",
+            "label": 0
+        },
+        {
+            "text": "Decision on Metformin deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Pending approval for Insulin.",
+            "label": 2
+        },
+        {
+            "text": "Patient is hesitant and declined COVID-19 Booster.",
+            "label": 1
+        },
+        {
+            "text": "Influenza Vaccine prescription sent, awaiting pharmacy confirmation.",
+            "label": 2
+        },
+        {
+            "text": "She accepted the recommendation for Insulin.",
+            "label": 0
+        },
+        {
+            "text": "Patient rejected the prescription for Metoprolol.",
+            "label": 1
+        },
+        {
+            "text": "Simvastatin order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Patient rejected the prescription for Pantoprazole.",
+            "label": 1
+        },
+        {
+            "text": "Patient does not want to take Pantoprazole.",
+            "label": 1
+        },
+        {
+            "text": "She accepted the recommendation for Insulin.",
+            "label": 0
+        },
+        {
+            "text": "Discussion about Metoprolol tabled for now.",
+            "label": 2
+        },
+        {
+            "text": "Refused Levothyroxine at this time.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the prescription for Albuterol.",
+            "label": 1
+        },
+        {
+            "text": "Patient does not want to take Levothyroxine.",
+            "label": 1
+        },
+        {
+            "text": "Patient agreed to start Metoprolol.",
+            "label": 0
+        },
+        {
+            "text": "Prescribed Simvastatin, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient verbally agreed to Sertraline therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient verbally agreed to Atorvastatin therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient consented to receive Amlodipine.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting labwork before initiating Hydrochlorothiazide.",
+            "label": 2
+        },
+        {
+            "text": "Patient verbally agreed to Lisinopril therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want to take Simvastatin.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the prescription for Ibuprofen.",
+            "label": 1
+        },
+        {
+            "text": "She declined the Hydrochlorothiazide offer.",
+            "label": 1
+        },
+        {
+            "text": "The patient refused the Sertraline.",
+            "label": 1
+        },
+        {
+            "text": "Refused Sertraline at this time.",
+            "label": 1
+        },
+        {
+            "text": "Patient verbally agreed to Atorvastatin therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined Amlodipine due to side effects.",
+            "label": 1
+        },
+        {
+            "text": "Patient states they will not take Simvastatin.",
+            "label": 1
+        },
+        {
+            "text": "Waiting for results before starting Albuterol.",
+            "label": 2
+        },
+        {
+            "text": "We are waiting on insurance for Gabapentin.",
+            "label": 2
+        },
+        {
+            "text": "Patient verbally agreed to Ibuprofen therapy.",
+            "label": 0
+        },
+        {
+            "text": "We are waiting on insurance for Simvastatin.",
+            "label": 2
+        },
+        {
+            "text": "Patient declined Losartan due to side effects.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting labwork before initiating Levothyroxine.",
+            "label": 2
+        },
+        {
+            "text": "The patient is compliant with Levothyroxine.",
+            "label": 0
+        },
+        {
+            "text": "She declined the Influenza Vaccine offer.",
+            "label": 1
+        },
+        {
+            "text": "Patient states they will not take Losartan.",
+            "label": 1
+        },
+        {
+            "text": "Patient is hesitant and declined Losartan.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting labwork before initiating Amoxicillin.",
+            "label": 2
+        },
+        {
+            "text": "Albuterol prescription sent, awaiting pharmacy confirmation.",
+            "label": 2
+        },
+        {
+            "text": "The patient is compliant with Albuterol.",
+            "label": 0
+        },
+        {
+            "text": "Decision on Atorvastatin deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Started Sertraline 50mg daily.",
+            "label": 0
+        },
+        {
+            "text": "Patient verbally agreed to Levothyroxine therapy.",
+            "label": 0
+        },
+        {
+            "text": "Refused Metformin at this time.",
+            "label": 1
+        },
+        {
+            "text": "Started Levothyroxine 50mg daily.",
+            "label": 0
+        },
+        {
+            "text": "Started COVID-19 Booster 50mg daily.",
+            "label": 0
+        },
+        {
+            "text": "Pending approval for Levothyroxine.",
+            "label": 2
+        },
+        {
+            "text": "Patient states they will not take Levothyroxine.",
+            "label": 1
+        },
+        {
+            "text": "He decided against Insulin.",
+            "label": 1
+        },
+        {
+            "text": "Metformin order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to proceed with Insulin.",
+            "label": 0
+        },
+        {
+            "text": "Patient agreed to start Ibuprofen.",
+            "label": 0
+        },
+        {
+            "text": "Declined Hydrochlorothiazide citing personal reasons.",
+            "label": 1
+        },
+        {
+            "text": "She accepted the recommendation for Simvastatin.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want to take Amlodipine.",
+            "label": 1
+        },
+        {
+            "text": "Gabapentin order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Patient does not want to take Simvastatin.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the prescription for Pantoprazole.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the prescription for Atorvastatin.",
+            "label": 1
+        },
+        {
+            "text": "Prescribed Losartan, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Prescribed Sertraline, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Status of Metformin is currently pending.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Albuterol, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "The patient refused the Metoprolol.",
+            "label": 1
+        },
+        {
+            "text": "Declined Losartan citing personal reasons.",
+            "label": 1
+        },
+        {
+            "text": "She accepted the recommendation for Atorvastatin.",
+            "label": 0
+        },
+        {
+            "text": "Patient agreed to start Ibuprofen.",
+            "label": 0
+        },
+        {
+            "text": "Losartan prescription sent, awaiting pharmacy confirmation.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to proceed with Atorvastatin.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Colchicine.",
+            "label": 0
+        },
+        {
+            "text": "Azithromycin is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient states they will not take Venlafaxine.",
+            "label": 1
+        },
+        {
+            "text": "Patient is compliant with Benzonatate.",
+            "label": 0
+        },
+        {
+            "text": "Refused Methotrexate due to ineffectiveness.",
+            "label": 1
+        },
+        {
+            "text": "Patient states they will not take Rosuvastatin.",
+            "label": 1
+        },
+        {
+            "text": "He decided against Citalopram.",
+            "label": 1
+        },
+        {
+            "text": "Agreed to start Vancomycin therapy.",
+            "label": 0
+        },
+        {
+            "text": "Decision on Pantoprazole deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Patient does not want to take Vancomycin.",
+            "label": 1
+        },
+        {
+            "text": "Patient declined Sitagliptin.",
+            "label": 1
+        },
+        {
+            "text": "Decision on Meloxicam deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Metoprolol.",
+            "label": 0
+        },
+        {
+            "text": "Decision on Gabapentin deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Losartan order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Patient declined Omeprazole.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting labwork before initiating Levothyroxine.",
+            "label": 2
+        },
+        {
+            "text": "Awaiting labwork before initiating Metoprolol.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Metformin, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Agreed to start Metoprolol therapy.",
+            "label": 0
+        },
+        {
+            "text": "Warfarin is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient does not want to take Bupropion.",
+            "label": 1
+        },
+        {
+            "text": "Aspirin is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Tramadol.",
+            "label": 0
+        },
+        {
+            "text": "Patient is compliant with Amlodipine.",
+            "label": 0
+        },
+        {
+            "text": "He decided against Ibuprofen.",
+            "label": 1
+        },
+        {
+            "text": "Waiting on insurance for Azithromycin.",
+            "label": 2
+        },
+        {
+            "text": "Patient states they will not take Rosuvastatin.",
+            "label": 1
+        },
+        {
+            "text": "Waiting on insurance for Benzonatate.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Spironolactone.",
+            "label": 0
+        },
+        {
+            "text": "Patient is compliant with Empagliflozin.",
+            "label": 0
+        },
+        {
+            "text": "Waiting on insurance for Nitroglycerin.",
+            "label": 2
+        },
+        {
+            "text": "He decided against Metformin.",
+            "label": 1
+        },
+        {
+            "text": "Agreed to start Vancomycin therapy.",
+            "label": 0
+        },
+        {
+            "text": "Pioglitazone order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Benzonatate is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient states they will not take Fluticasone.",
+            "label": 1
+        },
+        {
+            "text": "Patient states they will not take Pioglitazone.",
+            "label": 1
+        },
+        {
+            "text": "He decided against Tamsulosin.",
+            "label": 1
+        },
+        {
+            "text": "Patient states they will not take Tramadol.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting labwork before initiating Ibuprofen.",
+            "label": 2
+        },
+        {
+            "text": "Patient is compliant with Ondansetron.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting labwork before initiating Levothyroxine.",
+            "label": 2
+        },
+        {
+            "text": "She accepted the recommendation for Finasteride.",
+            "label": 0
+        },
+        {
+            "text": "Prescribed Bupropion, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient states they will not take Lisinopril.",
+            "label": 1
+        },
+        {
+            "text": "Prescribed Furosemide, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient states they will not take Azithromycin.",
+            "label": 1
+        },
+        {
+            "text": "Agreed to start Rivaroxaban therapy.",
+            "label": 0
+        },
+        {
+            "text": "She accepted the recommendation for Finasteride.",
+            "label": 0
+        },
+        {
+            "text": "Waiting on insurance for Trazodone.",
+            "label": 2
+        },
+        {
+            "text": "She accepted the recommendation for Pantoprazole.",
+            "label": 0
+        },
+        {
+            "text": "Refused Duloxetine due to patient preference.",
+            "label": 1
+        },
+        {
+            "text": "Patient accepted Tramadol.",
+            "label": 0
+        },
+        {
+            "text": "Furosemide is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Awaiting labwork before initiating Ondansetron.",
+            "label": 2
+        },
+        {
+            "text": "Amoxicillin is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient states they will not take Bupropion.",
+            "label": 1
+        },
+        {
+            "text": "Decision on Duloxetine deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Finasteride, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Rivaroxaban.",
+            "label": 0
+        },
+        {
+            "text": "She accepted the recommendation for Losartan.",
+            "label": 0
+        },
+        {
+            "text": "Prescribed Ondansetron, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Prescribed Omeprazole, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Refused Carvedilol due to fear of needles.",
+            "label": 1
+        },
+        {
+            "text": "Aspirin is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Fluticasone.",
+            "label": 0
+        },
+        {
+            "text": "Ondansetron is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Bupropion.",
+            "label": 0
+        },
+        {
+            "text": "Prescribed Pioglitazone, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient states they will not take Sitagliptin.",
+            "label": 1
+        },
+        {
+            "text": "Waiting on insurance for Hydrochlorothiazide.",
+            "label": 2
+        },
+        {
+            "text": "Patient declined Furosemide.",
+            "label": 1
+        },
+        {
+            "text": "She accepted the recommendation for Pantoprazole.",
+            "label": 0
+        },
+        {
+            "text": "Waiting on insurance for Levothyroxine.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to start Metoprolol therapy.",
+            "label": 0
+        },
+        {
+            "text": "She accepted the recommendation for Clopidogrel.",
+            "label": 0
+        },
+        {
+            "text": "Patient states they will not take Insulin Glargine.",
+            "label": 1
+        },
+        {
+            "text": "Waiting on insurance for Atorvastatin.",
+            "label": 2
+        },
+        {
+            "text": "She accepted the recommendation for Empagliflozin.",
+            "label": 0
+        },
+        {
+            "text": "Prescribed Spironolactone, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting labwork before initiating Ondansetron.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Colchicine, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want to take Duloxetine.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting labwork before initiating Meloxicam.",
+            "label": 2
+        },
+        {
+            "text": "Patient declined Pioglitazone.",
+            "label": 1
+        },
+        {
+            "text": "Pantoprazole order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "She accepted the recommendation for Levothyroxine.",
+            "label": 0
+        },
+        {
+            "text": "Patient is compliant with Venlafaxine.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want to take Metoprolol.",
+            "label": 1
+        },
+        {
+            "text": "Prescribed Benzonatate, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Prescribed Levothyroxine, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting labwork before initiating Meloxicam.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Sitagliptin.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined Pioglitazone.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting labwork before initiating Vancomycin.",
+            "label": 2
+        },
+        {
+            "text": "She accepted the recommendation for Nitroglycerin.",
+            "label": 0
+        },
+        {
+            "text": "Agreed to start Amoxicillin therapy.",
+            "label": 0
+        },
+        {
+            "text": "She accepted the recommendation for Amlodipine.",
+            "label": 0
+        },
+        {
+            "text": "Furosemide is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Benzonatate, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want to take Gabapentin.",
+            "label": 1
+        },
+        {
+            "text": "Clopidogrel order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Meloxicam is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Decision on Rivaroxaban deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to start Omeprazole therapy.",
+            "label": 0
+        },
+        {
+            "text": "Rosuvastatin order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Patient does not want to take Lisinopril.",
+            "label": 1
+        },
+        {
+            "text": "Agreed to start Carvedilol therapy.",
+            "label": 0
+        },
+        {
+            "text": "Finasteride is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Rosuvastatin, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "He decided against Losartan.",
+            "label": 1
+        },
+        {
+            "text": "Patient accepted Colchicine.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting labwork before initiating Bupropion.",
+            "label": 2
+        },
+        {
+            "text": "Patient states they will not take Albuterol.",
+            "label": 1
+        },
+        {
+            "text": "Prescribed Amlodipine, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want to take Methotrexate.",
+            "label": 1
+        },
+        {
+            "text": "Carvedilol order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to start Bupropion therapy.",
+            "label": 0
+        },
+        {
+            "text": "Waiting on insurance for Meloxicam.",
+            "label": 2
+        },
+        {
+            "text": "He decided against Citalopram.",
+            "label": 1
+        },
+        {
+            "text": "Prednisone order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Patient does not want to take Spironolactone.",
+            "label": 1
+        },
+        {
+            "text": "Duloxetine is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Albuterol.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined Spironolactone.",
+            "label": 1
+        },
+        {
+            "text": "Refused Fluticasone due to side effects.",
+            "label": 1
+        },
+        {
+            "text": "Patient declined Losartan.",
+            "label": 1
+        },
+        {
+            "text": "Metoprolol is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Simvastatin, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Rivaroxaban.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Levothyroxine.",
+            "label": 0
+        },
+        {
+            "text": "Agreed to start Tamsulosin therapy.",
+            "label": 0
+        },
+        {
+            "text": "Carvedilol is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Simvastatin.",
+            "label": 0
+        },
+        {
+            "text": "Patient is compliant with Aspirin.",
+            "label": 0
+        },
+        {
+            "text": "Agreed to start Atorvastatin therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient states they will not take Ondansetron.",
+            "label": 1
+        },
+        {
+            "text": "Refused Sitagliptin due to ineffectiveness.",
+            "label": 1
+        },
+        {
+            "text": "Pioglitazone is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Patient states they will not take Aspirin.",
+            "label": 1
+        },
+        {
+            "text": "Prednisone is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Warfarin, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Trazodone is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Rosuvastatin is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Empagliflozin order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Refused Ibuprofen due to fear of needles.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting labwork before initiating Ibuprofen.",
+            "label": 2
+        },
+        {
+            "text": "Decision on Ondansetron deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Prescribed Omeprazole, which the patient will take.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Rosuvastatin.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Amoxicillin.",
+            "label": 0
+        },
+        {
+            "text": "Refused Amoxicillin due to side effects.",
+            "label": 1
+        },
+        {
+            "text": "Warfarin order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Waiting on insurance for Prednisone.",
+            "label": 2
+        },
+        {
+            "text": "He decided against Aspirin.",
+            "label": 1
+        },
+        {
+            "text": "Decision on Apixaban deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "He decided against Bupropion.",
+            "label": 1
+        },
+        {
+            "text": "Venlafaxine is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to start Sitagliptin therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Metformin.",
+            "label": 0
+        },
+        {
+            "text": "Patient is compliant with Amoxicillin.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting labwork before initiating Hydrochlorothiazide.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Apixaban.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting labwork before initiating Doxycycline.",
+            "label": 2
+        },
+        {
+            "text": "Patient states they will not take Pioglitazone.",
+            "label": 1
+        },
+        {
+            "text": "Waiting on insurance for Duloxetine.",
+            "label": 2
+        },
+        {
+            "text": "Losartan is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Decision on Pioglitazone deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Patient is compliant with Fluticasone.",
+            "label": 0
+        },
+        {
+            "text": "Agreed to start Duloxetine therapy.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want to take Digoxin.",
+            "label": 1
+        },
+        {
+            "text": "Patient declined Azithromycin.",
+            "label": 1
+        },
+        {
+            "text": "Patient declined Vancomycin.",
+            "label": 1
+        },
+        {
+            "text": "Waiting on insurance for Bupropion.",
+            "label": 2
+        },
+        {
+            "text": "Awaiting labwork before initiating Aspirin.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Amoxicillin.",
+            "label": 0
+        },
+        {
+            "text": "Refused Pantoprazole due to side effects.",
+            "label": 1
+        },
+        {
+            "text": "He decided against Ibuprofen.",
+            "label": 1
+        },
+        {
+            "text": "Agreed to start Amlodipine therapy.",
+            "label": 0
+        },
+        {
+            "text": "Losartan order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Rivaroxaban order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Trazodone order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Awaiting labwork before initiating Duloxetine.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted Pioglitazone.",
+            "label": 0
+        },
+        {
+            "text": "Ibuprofen order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Decision on Amlodipine deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Decision on Colchicine deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Refused Furosemide due to cost.",
+            "label": 1
+        },
+        {
+            "text": "Tamsulosin is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "He decided against Atorvastatin.",
+            "label": 1
+        },
+        {
+            "text": "Patient does not want to take Metoprolol.",
+            "label": 1
+        },
+        {
+            "text": "She accepted the recommendation for Carvedilol.",
+            "label": 0
+        },
+        {
+            "text": "Decision on Trazodone deferred to next visit.",
+            "label": 2
+        },
+        {
+            "text": "Refused Azithromycin due to ineffectiveness.",
+            "label": 1
+        },
+        {
+            "text": "Methotrexate order is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Albuterol is pending approval.",
+            "label": 2
+        },
+        {
+            "text": "Waiting on insurance for Apixaban.",
+            "label": 2
+        },
+        {
+            "text": "Patient is compliant with Atorvastatin.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Prednisone.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Lipid Panel.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want Sleep Study.",
+            "label": 1
+        },
+        {
+            "text": "Completed Physical Therapy Evaluation during visit.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Physical Therapy Evaluation.",
+            "label": 0
+        },
+        {
+            "text": "Needs to schedule Shingles Vaccine.",
+            "label": 2
+        },
+        {
+            "text": "Scheduled Cholesterol Screening as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Opted out of Influenza Vaccine at this time.",
+            "label": 1
+        },
+        {
+            "text": "Agreed to proceed with COVID-19 Booster.",
+            "label": 0
+        },
+        {
+            "text": "Holter Monitor is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Refused Diabetic Eye Exam due to fear of procedure.",
+            "label": 1
+        },
+        {
+            "text": "Scheduled Holter Monitor as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Occupational Therapy Evaluation.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want Stress Test.",
+            "label": 1
+        },
+        {
+            "text": "Patient declined Thyroid Function Test.",
+            "label": 1
+        },
+        {
+            "text": "Patient consented to Smoking Cessation Counseling.",
+            "label": 0
+        },
+        {
+            "text": "Referral for CT Scan in process.",
+            "label": 2
+        },
+        {
+            "text": "Awaiting scheduling for Physical Therapy Evaluation.",
+            "label": 2
+        },
+        {
+            "text": "Awaiting scheduling for Shingles Vaccine.",
+            "label": 2
+        },
+        {
+            "text": "Patient does not want STD Screening Labs.",
+            "label": 1
+        },
+        {
+            "text": "Needs to schedule Diabetes Education Class.",
+            "label": 2
+        },
+        {
+            "text": "Completed Kidney Function Test during visit.",
+            "label": 0
+        },
+        {
+            "text": "Needs to schedule Colonoscopy.",
+            "label": 2
+        },
+        {
+            "text": "Patient rejected the recommendation for Ultrasound Abdomen.",
+            "label": 1
+        },
+        {
+            "text": "Opted out of STD Screening Labs at this time.",
+            "label": 1
+        },
+        {
+            "text": "Opted out of Diabetic Eye Exam at this time.",
+            "label": 1
+        },
+        {
+            "text": "Refused Colonoscopy due to lack of time.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting scheduling for Diabetic Eye Exam.",
+            "label": 2
+        },
+        {
+            "text": "Refused Occupational Therapy Evaluation due to side effects.",
+            "label": 1
+        },
+        {
+            "text": "Patient declined Shingles Vaccine.",
+            "label": 1
+        },
+        {
+            "text": "Patient accepted Influenza Vaccine.",
+            "label": 0
+        },
+        {
+            "text": "Weight Management Program is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Waiting on insurance for Thyroid Function Test.",
+            "label": 2
+        },
+        {
+            "text": "Smoking Cessation Counseling is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Scheduled Lipid Panel as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined Blood Pressure Check.",
+            "label": 1
+        },
+        {
+            "text": "Completed Shingles Vaccine during visit.",
+            "label": 0
+        },
+        {
+            "text": "CT Scan is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Decision on Pneumococcal Vaccine deferred.",
+            "label": 2
+        },
+        {
+            "text": "Patient is willing to undergo Tdap Vaccine.",
+            "label": 0
+        },
+        {
+            "text": "Waiting on insurance for Echocardiogram.",
+            "label": 2
+        },
+        {
+            "text": "Patient rejected the recommendation for Blood Pressure Check.",
+            "label": 1
+        },
+        {
+            "text": "Completed Influenza Vaccine during visit.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined Vitamin D.",
+            "label": 1
+        },
+        {
+            "text": "Decision on Vitamin D deferred.",
+            "label": 2
+        },
+        {
+            "text": "Awaiting scheduling for Cholesterol Screening.",
+            "label": 2
+        },
+        {
+            "text": "Refused Cholesterol Screening due to scheduling conflict.",
+            "label": 1
+        },
+        {
+            "text": "Patient consented to Weight Management Program.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Kidney Function Test.",
+            "label": 0
+        },
+        {
+            "text": "Patient accepted Kidney Function Test.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want Tdap Vaccine.",
+            "label": 1
+        },
+        {
+            "text": "Agreed to proceed with Diabetic Eye Exam.",
+            "label": 0
+        },
+        {
+            "text": "Patient rejected the recommendation for CBC Lab.",
+            "label": 1
+        },
+        {
+            "text": "Patient accepted Hepatitis B Vaccine.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined Shingles Vaccine.",
+            "label": 1
+        },
+        {
+            "text": "Scheduled Pap Smear as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Refused Lipid Panel due to fear of procedure.",
+            "label": 1
+        },
+        {
+            "text": "Patient accepted CBC Lab.",
+            "label": 0
+        },
+        {
+            "text": "Scheduled Liver Function Test as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Referral for Bone Density Scan in process.",
+            "label": 2
+        },
+        {
+            "text": "Needs to schedule Sleep Study.",
+            "label": 2
+        },
+        {
+            "text": "Patient is willing to undergo Lipid Panel.",
+            "label": 0
+        },
+        {
+            "text": "Needs to schedule Physical Therapy Evaluation.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to proceed with Nutritional Counseling.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined Pap Smear.",
+            "label": 1
+        },
+        {
+            "text": "Patient does not want Sleep Study.",
+            "label": 1
+        },
+        {
+            "text": "Referral for Nutritional Counseling in process.",
+            "label": 2
+        },
+        {
+            "text": "Completed Physical Therapy Evaluation during visit.",
+            "label": 0
+        },
+        {
+            "text": "Referral for Physical Therapy Evaluation in process.",
+            "label": 2
+        },
+        {
+            "text": "Vitamin D is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Decision on COVID-19 Booster deferred.",
+            "label": 2
+        },
+        {
+            "text": "Scheduled Mammogram as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Refused Sleep Study due to cost.",
+            "label": 1
+        },
+        {
+            "text": "Patient is willing to undergo HPV Vaccine.",
+            "label": 0
+        },
+        {
+            "text": "Tdap Vaccine is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Refused Mammogram due to transportation issues.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the recommendation for Mammogram.",
+            "label": 1
+        },
+        {
+            "text": "Scheduled Ultrasound Abdomen as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting scheduling for Stress Test.",
+            "label": 2
+        },
+        {
+            "text": "Patient consented to Influenza Vaccine.",
+            "label": 0
+        },
+        {
+            "text": "Patient declined Blood Pressure Check.",
+            "label": 1
+        },
+        {
+            "text": "Patient declined Lipid Panel.",
+            "label": 1
+        },
+        {
+            "text": "Referral for COVID-19 Booster in process.",
+            "label": 2
+        },
+        {
+            "text": "Referral for Speech Therapy Evaluation in process.",
+            "label": 2
+        },
+        {
+            "text": "Patient declined Thyroid Function Test.",
+            "label": 1
+        },
+        {
+            "text": "Patient consented to Physical Therapy Evaluation.",
+            "label": 0
+        },
+        {
+            "text": "Opted out of Physical Therapy Evaluation at this time.",
+            "label": 1
+        },
+        {
+            "text": "Referral for Lipid Panel in process.",
+            "label": 2
+        },
+        {
+            "text": "Patient consented to Colonoscopy.",
+            "label": 0
+        },
+        {
+            "text": "Agreed to proceed with CT Scan.",
+            "label": 0
+        },
+        {
+            "text": "Waiting on insurance for CBC Lab.",
+            "label": 2
+        },
+        {
+            "text": "Opted out of Kidney Function Test at this time.",
+            "label": 1
+        },
+        {
+            "text": "Referral for Cholesterol Screening in process.",
+            "label": 2
+        },
+        {
+            "text": "Agreed to proceed with Echocardiogram.",
+            "label": 0
+        },
+        {
+            "text": "Blood Pressure Check is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Patient is willing to undergo CBC Lab.",
+            "label": 0
+        },
+        {
+            "text": "Opted out of CT Scan at this time.",
+            "label": 1
+        },
+        {
+            "text": "Patient accepted Blood Pressure Check.",
+            "label": 0
+        },
+        {
+            "text": "CT Scan is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Patient declined Blood Pressure Check.",
+            "label": 1
+        },
+        {
+            "text": "Patient accepted Cholesterol Screening.",
+            "label": 0
+        },
+        {
+            "text": "Refused Cholesterol Screening due to patient preference.",
+            "label": 1
+        },
+        {
+            "text": "Opted out of Speech Therapy Evaluation at this time.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the recommendation for Lipid Panel.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the recommendation for COVID-19 Booster.",
+            "label": 1
+        },
+        {
+            "text": "Waiting on insurance for Ultrasound Abdomen.",
+            "label": 2
+        },
+        {
+            "text": "Scheduled Kidney Function Test as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Agreed to proceed with Speech Therapy Evaluation.",
+            "label": 0
+        },
+        {
+            "text": "Referral for Pap Smear in process.",
+            "label": 2
+        },
+        {
+            "text": "Scheduled Mammogram as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want Thyroid Function Test.",
+            "label": 1
+        },
+        {
+            "text": "Patient consented to Blood Pressure Check.",
+            "label": 0
+        },
+        {
+            "text": "Agreed to proceed with Chest X-Ray.",
+            "label": 0
+        },
+        {
+            "text": "Waiting on insurance for Mammogram.",
+            "label": 2
+        },
+        {
+            "text": "Scheduled Bone Density Scan as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting scheduling for Chest X-Ray.",
+            "label": 2
+        },
+        {
+            "text": "Awaiting scheduling for Chest X-Ray.",
+            "label": 2
+        },
+        {
+            "text": "Patient rejected the recommendation for Holter Monitor.",
+            "label": 1
+        },
+        {
+            "text": "Scheduled Sleep Study as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Patient is willing to undergo Lipid Panel.",
+            "label": 0
+        },
+        {
+            "text": "Influenza Vaccine is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Decision on Liver Function Test deferred.",
+            "label": 2
+        },
+        {
+            "text": "Opted out of Smoking Cessation Counseling at this time.",
+            "label": 1
+        },
+        {
+            "text": "Patient rejected the recommendation for Pneumococcal Vaccine.",
+            "label": 1
+        },
+        {
+            "text": "Patient does not want Shingles Vaccine.",
+            "label": 1
+        },
+        {
+            "text": "HPV Vaccine is pending authorization.",
+            "label": 2
+        },
+        {
+            "text": "Awaiting scheduling for Influenza Vaccine.",
+            "label": 2
+        },
+        {
+            "text": "Opted out of Pneumococcal Vaccine at this time.",
+            "label": 1
+        },
+        {
+            "text": "Referral for Chest X-Ray in process.",
+            "label": 2
+        },
+        {
+            "text": "Patient rejected the recommendation for Tdap Vaccine.",
+            "label": 1
+        },
+        {
+            "text": "Awaiting scheduling for STD Screening Labs.",
+            "label": 2
+        },
+        {
+            "text": "Scheduled Speech Therapy Evaluation as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting scheduling for Ultrasound Abdomen.",
+            "label": 2
+        },
+        {
+            "text": "Patient rejected the recommendation for Pneumococcal Vaccine.",
+            "label": 1
+        },
+        {
+            "text": "Agreed to proceed with Bone Density Scan.",
+            "label": 0
+        },
+        {
+            "text": "Patient rejected the recommendation for Hepatitis B Vaccine.",
+            "label": 1
+        },
+        {
+            "text": "Scheduled Stress Test as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting scheduling for Liver Function Test.",
+            "label": 2
+        },
+        {
+            "text": "Scheduled Speech Therapy Evaluation as recommended.",
+            "label": 0
+        },
+        {
+            "text": "Waiting on insurance for Diabetic Eye Exam.",
+            "label": 2
+        },
+        {
+            "text": "Patient accepted COVID-19 Booster.",
+            "label": 0
+        },
+        {
+            "text": "Awaiting scheduling for Influenza Vaccine.",
+            "label": 2
+        },
+        {
+            "text": "Patient does not want Smoking Cessation Counseling.",
+            "label": 1
+        },
+        {
+            "text": "Patient is willing to undergo COVID-19 Booster.",
+            "label": 0
+        },
+        {
+            "text": "Patient does not want Influenza Vaccine.",
+            "label": 1
+        },
+        {
+            "text": "Patient declined Smoking Cessation Counseling.",
+            "label": 1
+        },
+        {
+            "text": "Patient is willing to undergo STD Screening Labs.",
+            "label": 0
+        },
+        {
+            "text": "Completed Echocardiogram during visit.",
+            "label": 0
+        },
+        {
+            "text": "Refused Liver Function Test due to patient preference.",
+            "label": 1
+        },
+        {
+            "text": "Patient is willing to undergo Liver Function Test.",
+            "label": 0
+        },
+        {
+            "text": "Referral for Nutritional Counseling in process.",
+            "label": 2
+        }
+    ]
+}

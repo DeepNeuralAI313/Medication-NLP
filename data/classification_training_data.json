@@ -1,0 +1,773 @@
+{
+    "description": "Training data for medication sentence classification - 200 clinical sentences",
+    "labels": {
+        "0": "non_medication",
+        "1": "medication_related"
+    },
+    "data": [
+        {
+            "text": "The influenza vaccine was offered and administered without complications.",
+            "label": 1
+        },
+        {
+            "text": "The COVID-19 booster was discussed in detail, including benefits and potential side effects.",
+            "label": 1
+        },
+        {
+            "text": "Routine laboratory work including a complete blood count (CBC) and lipid panel was ordered to assess overall health status.",
+            "label": 0
+        },
+        {
+            "text": "Metformin therapy was recommended and the patient agreed to initiate the medication as prescribed.",
+            "label": 1
+        },
+        {
+            "text": "HbA1c laboratory results were reviewed and discussed.",
+            "label": 0
+        },
+        {
+            "text": "The annual influenza vaccine was offered but the patient declined, stating personal preference.",
+            "label": 1
+        },
+        {
+            "text": "Foot exam and eye exam were reviewed, with the eye exam referral pending scheduling.",
+            "label": 0
+        },
+        {
+            "text": "At this visit, the patient received the Tdap vaccination after counseling regarding pertussis prevention.",
+            "label": 1
+        },
+        {
+            "text": "Cholesterol management was discussed, and the patient agreed to begin Atorvastatin therapy.",
+            "label": 1
+        },
+        {
+            "text": "A screening colonoscopy was recommended based on age and risk factors.",
+            "label": 0
+        },
+        {
+            "text": "The patient completed the COVID-19 vaccine primary series previously.",
+            "label": 1
+        },
+        {
+            "text": "A screening mammogram was ordered due to age-appropriate preventive care guidelines.",
+            "label": 0
+        },
+        {
+            "text": "Blood pressure readings were elevated, and initiation of antihypertensive therapy with Lisinopril was recommended.",
+            "label": 1
+        },
+        {
+            "text": "The patient declined medication initiation and preferred lifestyle modifications first.",
+            "label": 1
+        },
+        {
+            "text": "During the visit, the shingles (zoster) vaccine was administered successfully.",
+            "label": 1
+        },
+        {
+            "text": "Recent lipid panel results were reviewed and found to be within acceptable ranges.",
+            "label": 0
+        },
+        {
+            "text": "Imaging of the right knee via X-ray was recommended due to chronic pain symptoms.",
+            "label": 0
+        },
+        {
+            "text": "The patient declined imaging at this time, stating symptoms were manageable.",
+            "label": 0
+        },
+        {
+            "text": "The influenza vaccine was discussed and the patient agreed to receive it.",
+            "label": 1
+        },
+        {
+            "text": "Vitamin D supplementation was prescribed due to previously noted deficiency.",
+            "label": 1
+        },
+        {
+            "text": "A blood pressure check was recommended but remains pending.",
+            "label": 0
+        },
+        {
+            "text": "During evaluation for upper respiratory symptoms, the patient declined the COVID-19 booster after discussion.",
+            "label": 1
+        },
+        {
+            "text": "Amoxicillin was prescribed for a suspected bacterial infection.",
+            "label": 1
+        },
+        {
+            "text": "A chest X-ray was completed to rule out pneumonia.",
+            "label": 0
+        },
+        {
+            "text": "At this preventive visit, the HPV vaccine was administered after reviewing age-based recommendations.",
+            "label": 1
+        },
+        {
+            "text": "A Pap smear was recommended for cervical cancer screening.",
+            "label": 0
+        },
+        {
+            "text": "Sexually transmitted disease (STD) screening labs were ordered and are pending completion.",
+            "label": 0
+        },
+        {
+            "text": "The patient was started on Insulin Glargine 10 units nightly for glycemic control.",
+            "label": 1
+        },
+        {
+            "text": "Metoprolol succinate 25 mg daily was prescribed for hypertension management.",
+            "label": 1
+        },
+        {
+            "text": "The patient reported taking over-the-counter ibuprofen for headache relief.",
+            "label": 1
+        },
+        {
+            "text": "A referral to physical therapy was made for chronic back pain management.",
+            "label": 0
+        },
+        {
+            "text": "The physician recommended starting anticoagulation therapy with Warfarin.",
+            "label": 1
+        },
+        {
+            "text": "Patient education regarding proper inhaler technique was provided.",
+            "label": 1
+        },
+        {
+            "text": "Routine follow-up appointment was scheduled in 3 months.",
+            "label": 0
+        },
+        {
+            "text": "Levothyroxine 75 mcg daily was continued for hypothyroidism management.",
+            "label": 1
+        },
+        {
+            "text": "Dietary modifications including sodium restriction were discussed.",
+            "label": 0
+        },
+        {
+            "text": "Albuterol inhaler was prescribed for rescue therapy of asthma symptoms.",
+            "label": 1
+        },
+        {
+            "text": "The patient demonstrated proper use of the epinephrine auto-injector.",
+            "label": 1
+        },
+        {
+            "text": "Annual diabetic foot examination was performed and documented.",
+            "label": 0
+        },
+        {
+            "text": "Citalopram dose was increased to 40 mg daily for depression management.",
+            "label": 1
+        },
+        {
+            "text": "The patient was advised to continue home blood glucose monitoring.",
+            "label": 0
+        },
+        {
+            "text": "Nitroglycerin sublingual tablets were prescribed for angina prophylaxis.",
+            "label": 1
+        },
+        {
+            "text": "Smoking cessation counseling was provided during the visit.",
+            "label": 0
+        },
+        {
+            "text": "Simvastatin 20 mg nightly was initiated for hyperlipidemia treatment.",
+            "label": 1
+        },
+        {
+            "text": "The patient was referred to ophthalmology for annual diabetic retinopathy screening.",
+            "label": 0
+        },
+        {
+            "text": "Furosemide 40 mg daily was prescribed for edema management.",
+            "label": 1
+        },
+        {
+            "text": "Exercise recommendations including 30 minutes of daily walking were discussed.",
+            "label": 0
+        },
+        {
+            "text": "Patient was educated on medication adherence for blood pressure control.",
+            "label": 1
+        },
+        {
+            "text": "Routine vaccination schedule was reviewed and updated.",
+            "label": 1
+        },
+        {
+            "text": "The physician ordered an echocardiogram to evaluate cardiac function.",
+            "label": 0
+        },
+        {
+            "text": "Allopurinol 300 mg daily was prescribed for gout prophylaxis.",
+            "label": 1
+        },
+        {
+            "text": "Weight management strategies were discussed with the nutritionist.",
+            "label": 0
+        },
+        {
+            "text": "Patient reported improved symptoms after starting Pantoprazole for GERD.",
+            "label": 1
+        },
+        {
+            "text": "Annual wellness examination was completed and documented.",
+            "label": 0
+        },
+        {
+            "text": "Tramadol was prescribed for moderate pain management post-procedure.",
+            "label": 1
+        },
+        {
+            "text": "Sleep hygiene education was provided for insomnia management.",
+            "label": 0
+        },
+        {
+            "text": "Patient was started on Chlorthalidone for blood pressure control.",
+            "label": 1
+        },
+        {
+            "text": "Diabetic education regarding carbohydrate counting was reinforced.",
+            "label": 0
+        },
+        {
+            "text": "The influenza vaccine administration was documented in the EHR.",
+            "label": 1
+        },
+        {
+            "text": "Stress management techniques including meditation were discussed.",
+            "label": 0
+        },
+        {
+            "text": "Gabapentin 300 mg TID was prescribed for neuropathic pain.",
+            "label": 1
+        },
+        {
+            "text": "Patient was referred to cardiology for abnormal EKG findings.",
+            "label": 0
+        },
+        {
+            "text": "Alendronate 70 mg weekly was prescribed for osteoporosis prevention.",
+            "label": 1
+        },
+        {
+            "text": "Fall prevention strategies were discussed with the elderly patient.",
+            "label": 0
+        },
+        {
+            "text": "Patient reported compliance with prescribed Metformin regimen.",
+            "label": 1
+        },
+        {
+            "text": "Annual skin check for suspicious lesions was performed.",
+            "label": 0
+        },
+        {
+            "text": "Tiotropium inhaler was added for COPD maintenance therapy.",
+            "label": 1
+        },
+        {
+            "text": "Advance directive discussion was initiated and documented.",
+            "label": 0
+        },
+        {
+            "text": "Patient reported allergic reaction to Penicillin in the past.",
+            "label": 1
+        },
+        {
+            "text": "Hearing screening was performed and results were within normal limits.",
+            "label": 0
+        },
+        {
+            "text": "Sertraline was initiated for anxiety disorder treatment.",
+            "label": 1
+        },
+        {
+            "text": "Smoking status was documented as former smoker.",
+            "label": 0
+        },
+        {
+            "text": "Patient was educated on proper insulin injection technique.",
+            "label": 1
+        },
+        {
+            "text": "Family history of cardiovascular disease was updated.",
+            "label": 0
+        },
+        {
+            "text": "Clopidogrel was prescribed for secondary stroke prevention.",
+            "label": 1
+        },
+        {
+            "text": "Social support assessment was completed during the visit.",
+            "label": 0
+        },
+        {
+            "text": "Patient reported taking Aspirin 81 mg daily for cardiac protection.",
+            "label": 1
+        },
+        {
+            "text": "Depression screening using PHQ-9 was administered.",
+            "label": 0
+        },
+        {
+            "text": "Lorazepam was prescribed for short-term anxiety management.",
+            "label": 1
+        },
+        {
+            "text": "Patient demonstrated proper blood pressure monitoring technique.",
+            "label": 0
+        },
+        {
+            "text": "Pneumococcal vaccine was administered per CDC guidelines.",
+            "label": 1
+        },
+        {
+            "text": "Alcohol consumption was assessed and documented.",
+            "label": 0
+        },
+        {
+            "text": "Patient was started on Hydrochlorothiazide for hypertension.",
+            "label": 1
+        },
+        {
+            "text": "Vision screening revealed need for updated eyeglass prescription.",
+            "label": 0
+        },
+        {
+            "text": "Warfarin dosage was adjusted based on INR results.",
+            "label": 1
+        },
+        {
+            "text": "Functional status assessment was performed for elderly patient.",
+            "label": 0
+        },
+        {
+            "text": "Patient reported improvement with Lisinopril therapy.",
+            "label": 1
+        },
+        {
+            "text": "Nutritional assessment revealed need for protein supplementation.",
+            "label": 0
+        },
+        {
+            "text": "Topical corticosteroid was prescribed for eczema flare.",
+            "label": 1
+        },
+        {
+            "text": "Cognitive assessment was within normal limits.",
+            "label": 0
+        },
+        {
+            "text": "Patient was educated on proper use of rescue inhaler.",
+            "label": 1
+        },
+        {
+            "text": "Home safety evaluation recommendations were provided.",
+            "label": 0
+        },
+        {
+            "text": "Methotrexate was prescribed for rheumatoid arthritis management.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported regular exercise routine of 150 minutes weekly.",
+            "label": 0
+        },
+        {
+            "text": "Antibiotic prophylaxis was prescribed for dental procedure.",
+            "label": 1
+        },
+        {
+            "text": "Advance care planning discussion was documented.",
+            "label": 0
+        },
+        {
+            "text": "Patient reported adherence to Levothyroxine medication.",
+            "label": 1
+        },
+        {
+            "text": "Social determinants of health were assessed during visit.",
+            "label": 0
+        },
+        {
+            "text": "Antiviral medication was prescribed for herpes zoster outbreak.",
+            "label": 1
+        },
+        {
+            "text": "Patient's living situation was documented as stable.",
+            "label": 0
+        },
+        {
+            "text": "Chemotherapy regimen was discussed with oncology team.",
+            "label": 1
+        },
+        {
+            "text": "Bone density test results were reviewed with patient.",
+            "label": 0
+        },
+        {
+            "text": "Antiplatelet therapy was continued post-stent placement.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported adequate social support system.",
+            "label": 0
+        },
+        {
+            "text": "Insulin sliding scale was prescribed for inpatient glucose management.",
+            "label": 1
+        },
+        {
+            "text": "Sleep study results indicated mild obstructive sleep apnea.",
+            "label": 0
+        },
+        {
+            "text": "Patient was started on CPAP therapy for sleep apnea.",
+            "label": 1
+        },
+        {
+            "text": "Occupational therapy evaluation was recommended.",
+            "label": 0
+        },
+        {
+            "text": "Antidepressant therapy showed significant symptom improvement.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported improved quality of life with current treatment.",
+            "label": 0
+        },
+        {
+            "text": "Benzodiazepine taper schedule was initiated.",
+            "label": 1
+        },
+        {
+            "text": "Patient demonstrated understanding of dietary restrictions.",
+            "label": 0
+        },
+        {
+            "text": "Anticoagulation bridge therapy was prescribed perioperatively.",
+            "label": 1
+        },
+        {
+            "text": "Patient's immunization records were verified and updated.",
+            "label": 0
+        },
+        {
+            "text": "Opioid pain medication was prescribed for post-operative pain.",
+            "label": 1
+        },
+        {
+            "text": "Patient agreed to participate in smoking cessation program.",
+            "label": 0
+        },
+        {
+            "text": "Antiretroviral therapy was adjusted based on viral load.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported consistent use of sunscreen protection.",
+            "label": 0
+        },
+        {
+            "text": "Topical antibiotic ointment was prescribed for skin infection.",
+            "label": 1
+        },
+        {
+            "text": "Patient's advance directive was placed in medical record.",
+            "label": 0
+        },
+        {
+            "text": "Chemotherapy side effect management medications were prescribed.",
+            "label": 1
+        },
+        {
+            "text": "Patient demonstrated proper wound care technique.",
+            "label": 0
+        },
+        {
+            "text": "Immunosuppressant therapy was initiated for autoimmune condition.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported regular participation in support group.",
+            "label": 0
+        },
+        {
+            "text": "Antihypertensive combination therapy was prescribed.",
+            "label": 1
+        },
+        {
+            "text": "Patient's home medication list was reconciled.",
+            "label": 0
+        },
+        {
+            "text": "Analgesic patch was prescribed for chronic pain management.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported adequate pain control with current regimen.",
+            "label": 0
+        },
+        {
+            "text": "Antipsychotic medication was adjusted based on symptoms.",
+            "label": 1
+        },
+        {
+            "text": "Patient's functional mobility was assessed as independent.",
+            "label": 0
+        },
+        {
+            "text": "Diuretic therapy was effective in reducing edema.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported compliance with prescribed diet plan.",
+            "label": 0
+        },
+        {
+            "text": "Anticonvulsant medication blood levels were therapeutic.",
+            "label": 1
+        },
+        {
+            "text": "Patient's substance use history was documented.",
+            "label": 0
+        },
+        {
+            "text": "Bronchodilator therapy improved pulmonary function tests.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported regular attendance at medical appointments.",
+            "label": 0
+        },
+        {
+            "text": "Hormone replacement therapy was discussed for menopause.",
+            "label": 1
+        },
+        {
+            "text": "Patient's health literacy was assessed as adequate.",
+            "label": 0
+        },
+        {
+            "text": "Ophthalmic drops were prescribed for glaucoma management.",
+            "label": 1
+        },
+        {
+            "text": "Patient demonstrated proper use of medical equipment.",
+            "label": 0
+        },
+        {
+            "text": "Antiemetic medication was prescribed for chemotherapy.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported understanding of treatment plan.",
+            "label": 0
+        },
+        {
+            "text": "Transdermal medication patch was applied during visit.",
+            "label": 1
+        },
+        {
+            "text": "Patient's care preferences were documented in EHR.",
+            "label": 0
+        },
+        {
+            "text": "Antifungal treatment was prescribed for candidiasis.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported adherence to exercise recommendations.",
+            "label": 0
+        },
+        {
+            "text": "Bisphosphonate therapy was continued for osteoporosis.",
+            "label": 1
+        },
+        {
+            "text": "Patient's transportation needs for appointments were assessed.",
+            "label": 0
+        },
+        {
+            "text": "Antiplatelet therapy was prescribed after MI.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported stable housing situation.",
+            "label": 0
+        },
+        {
+            "text": "Inhaled corticosteroid was prescribed for asthma control.",
+            "label": 1
+        },
+        {
+            "text": "Patient's medication storage was assessed as appropriate.",
+            "label": 0
+        },
+        {
+            "text": "Antiviral prophylaxis was prescribed for influenza exposure.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported regular self-monitoring of symptoms.",
+            "label": 0
+        },
+        {
+            "text": "Subcutaneous injection technique was taught to patient.",
+            "label": 1
+        },
+        {
+            "text": "Patient's emergency contact information was verified.",
+            "label": 0
+        },
+        {
+            "text": "Analgesic ladder approach was used for pain management.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported adequate social support network.",
+            "label": 0
+        },
+        {
+            "text": "Antidepressant combination therapy was initiated.",
+            "label": 1
+        },
+        {
+            "text": "Patient's health goals for upcoming year were discussed.",
+            "label": 0
+        },
+        {
+            "text": "Immunomodulator therapy was prescribed for inflammatory condition.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported understanding of medication side effects.",
+            "label": 0
+        },
+        {
+            "text": "Topical retinoid was prescribed for acne treatment.",
+            "label": 1
+        },
+        {
+            "text": "Patient's vaccination status was reviewed and documented.",
+            "label": 0
+        },
+        {
+            "text": "Anticoagulation therapy monitoring plan was established.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported ability to afford prescribed medications.",
+            "label": 0
+        },
+        {
+            "text": "Inhaler spacer device was prescribed for improved delivery.",
+            "label": 1
+        },
+        {
+            "text": "Patient's medication administration schedule was reviewed.",
+            "label": 0
+        },
+        {
+            "text": "Antibiotic therapy was completed per treatment guidelines.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported no barriers to medication adherence.",
+            "label": 0
+        },
+        {
+            "text": "Hypoglycemic medication was adjusted based on glucose logs.",
+            "label": 1
+        },
+        {
+            "text": "Patient's understanding of disease process was assessed.",
+            "label": 0
+        },
+        {
+            "text": "Nasal corticosteroid spray was prescribed for allergies.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported regular follow-up with specialist.",
+            "label": 0
+        },
+        {
+            "text": "Medication reconciliation revealed no discrepancies.",
+            "label": 1
+        },
+        {
+            "text": "Patient's health maintenance activities were up to date.",
+            "label": 0
+        },
+        {
+            "text": "Prescription refills were authorized during the visit.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported compliance with treatment recommendations.",
+            "label": 0
+        },
+        {
+            "text": "Antipsychotic depot injection was administered.",
+            "label": 1
+        },
+        {
+            "text": "Patient's quality of life measures were documented.",
+            "label": 0
+        },
+        {
+            "text": "Antihistamine was prescribed for allergic rhinitis.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported adequate symptom control with therapy.",
+            "label": 0
+        },
+        {
+            "text": "Insulin pump settings were adjusted during visit.",
+            "label": 1
+        },
+        {
+            "text": "Patient's self-management skills were evaluated.",
+            "label": 0
+        },
+        {
+            "text": "Antiretroviral adherence counseling was provided.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported stable mental health status.",
+            "label": 0
+        },
+        {
+            "text": "Topical analgesic was prescribed for musculoskeletal pain.",
+            "label": 1
+        },
+        {
+            "text": "Patient's health promotion activities were encouraged.",
+            "label": 0
+        },
+        {
+            "text": "Medication assisted treatment was initiated for addiction.",
+            "label": 1
+        },
+        {
+            "text": "Patient reported positive response to treatment plan.",
+            "label": 0
+        },
+        {
+            "text": "Prophylactic antibiotic was prescribed for recurrent UTI.",
+            "label": 1
+        }
+    ]
+}

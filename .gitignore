@@ -1,0 +1,13 @@
+# Ignore models
+models/
+*.pt
+*.bin
+*.h5
+
+# Ignore temp folders
+delete/
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore data samples if needed
+*.csv
